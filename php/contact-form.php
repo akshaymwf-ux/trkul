@@ -24,7 +24,7 @@ if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
 $to      = 'hello@tarkulconnect.com';
 $subject = 'New Contact Form Submission - Tarkul Connect';
 $body    = "Name: $name\nEmail: $email\nCompany: $company\n\nMessage:\n$message";
-$headers = "From: $email\r\nReply-To: $email\r\nContent-Type: text/plain; charset=UTF-8";
+$headers = "From: noreply@tarkulconnect.com\r\nReply-To: $email\r\nContent-Type: text/plain; charset=UTF-8";
 
 $sent = mail($to, $subject, $body, $headers);
 
