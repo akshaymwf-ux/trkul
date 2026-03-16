@@ -115,10 +115,9 @@
         .catch(function () {
           showMessage(
             msgEl,
-            'Thank you for your interest! Please email us directly at hello@tarkulconnect.com',
-            'success'
+            'Unable to send your message right now. Please email us directly at hello@tarkulconnect.com',
+            'error'
           );
-          contactForm.reset();
         })
         .finally(function () {
           submitBtn.textContent = 'Send Message';

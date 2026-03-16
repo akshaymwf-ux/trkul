@@ -16,7 +16,7 @@ if (empty($name) || empty($email) || empty($message)) {
     exit;
 }
 
-if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
+if (!filter_var($email, FILTER_VALIDATE_EMAIL) || preg_match('/[\r\n]/', $email)) {
     echo json_encode(['success' => false, 'message' => 'Please provide a valid email address.']);
     exit;
 }
